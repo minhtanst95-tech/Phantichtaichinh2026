@@ -1,0 +1,5 @@
+{
+  "name": "PHÂN TÍCH BÁO CÁO TÀI CHÍNH",
+  "description": "Phân tích báo cáo tài chính thông minh sử dụng Gemini AI, hỗ trợ đọc PDF, tính toán chỉ số và vẽ biểu đồ so sánh.",
+  "requestFramePermissions": []
+}
